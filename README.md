@@ -7,7 +7,7 @@ Fourth-year CSIE student at **National Kaohsiung University of Science and Techn
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-yuchan27.github.io-F39A71?style=for-the-badge&logo=githubpages&logoColor=white)](https://yuchan27.github.io/?lang=en)
 [![GitHub](https://img.shields.io/badge/GITHUB-yuchan27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuchan27)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Yu--Cheng%20Chien-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yu-cheng-chien-a42472384/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Yu--Cheng%20Chien-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yu-cheng-c-a42472384/?isSelfProfile=true)
 
 **Email:** [wuwu6249@gmail.com](mailto:wuwu6249@gmail.com)
 
