@@ -1,84 +1,33 @@
-# Hi, I'm Yu-Cheng Chien / yuchan
-
-**Backend Developer × AI Builder**  
-Fourth-year CSIE student at **National Kaohsiung University of Science and Technology (NKUST)**.
-
 **English** | [繁體中文](README.zh-TW.md)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-yuchan27.github.io-F39A71?style=for-the-badge&logo=githubpages&logoColor=white)](https://yuchan27.github.io/?lang=en)
-[![GitHub](https://img.shields.io/badge/GITHUB-yuchan27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yuchan27)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Yu--Cheng%20Chien-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yu-cheng-c-a42472384/?isSelfProfile=true)
+[![yuchan27.github.io: a building at night, where each room is a project](https://yuchan27.github.io/assets/img/share-en.png)](https://yuchan27.github.io/?lang=en)
 
-**Email:** [wuwu6249@gmail.com](mailto:wuwu6249@gmail.com)
+# Yu-Cheng Chien
 
----
+Call me yuchan. Fourth-year computer science student at NKUST, working on backends for search, realtime voice and health data.
 
-## About me
+I care about how a system works: where the data comes from, how services connect, and what happens when one fails.
 
-I mainly work on **backend systems and AI applications**. My current focus is not only on model capability, but on how data, retrieval, APIs, realtime interaction and infrastructure fit together into a usable system.
+[Website](https://yuchan27.github.io/?lang=en) | [Email](mailto:wuwu6249@gmail.com) | [LinkedIn](https://www.linkedin.com/in/yu-cheng-chien-a42472384/)
 
-- **NKUST CSIE · Year 4**
-- Focus: **AI / RAG / Machine Learning / Deep Learning**
-- Main direction: **Backend Engineering & Data Systems**
-- Building with **Realtime Voice-to-Voice / WebSocket / Twilio / Realtime API**
-- Working with **Back4App / Parse / PostgreSQL / pgvector / GeoPoint**
-- Interested in **HealthTech and production-ready AI systems**
+## Projects
 
-## Core skills
+- **[Fire Vision Command Center](https://github.com/yuchan27/Vision-Communication-Routing-based-on-Sensor-Fusion)**: four cameras, YOLO fire and smoke detection, and a breadth-first search for a safe way out. Research prototype.
+- **[Wasteland Recycler](https://github.com/yuchan27/Game)**: a single-player pixel game made in Godot. In development.
+- **[Cat Future Lab](https://github.com/yuchan27/Anime_Cat)**: a website you control in plain words. The model proposes, the code checks, you decide.
+- **[FoodLens AI](https://github.com/yuchan27/Ingredient-AI)**: an Android app that turns a photo of a meal or food label into an editable record.
 
-### AI & Retrieval
-`Hybrid RAG` · `Embeddings` · `Reranking` · `LLM Applications` · `Gemini` · `YOLOv11` · `Computer Vision`
+Private projects:
 
-### Backend & Data
-`Node.js` · `TypeScript` · `JavaScript` · `Python` · `REST API` · `WebSocket` · `PostgreSQL` · `pgvector` · `Back4App / Parse` · `Firebase`
+- **Hybrid search**: keyword and vector search with reranking, isolated per tenant.
+- **Realtime voice calls**: Twilio call audio, streamed both ways to a realtime voice model.
+- **Health data**: Taiwan's health service listings, merged, deduplicated and aligned.
 
-### Infrastructure & Integration
-`Vercel` · `Twilio Voice` · `Realtime API` · `Git / GitHub` · `Data Pipelines` · `GeoPoint`
+## Tools
 
----
-
-## Selected work
-
-### Hybrid RAG / DigiMed LineOA
-A multi-tenant clinic LINE OA backend that combines keyword search, vector retrieval, reranking and LLM response generation. The retrieval flow uses PostgreSQL / pgvector and supports fallback behavior when reranking is unavailable.
-
-**Stack:** TypeScript / PostgreSQL / pgvector / Hybrid RAG / BGE Reranker
-
-### Realtime Voice-to-Voice
-Phone-based AI voice assistant experiments using Twilio Voice, Media Streams and Realtime APIs, with bidirectional audio streaming over WebSocket.
-
-**Stack:** Node.js / WebSocket / Twilio / Realtime API
-
-### Health Resource Data Pipeline
-Healthcare resource data processing for Taiwan: source fusion, deduplication, address / phone normalization, category mapping, GeoPoint alignment and Back4App import preparation.
-
-**Stack:** Back4App / Parse / CSV / JSON / GeoPoint / Data Cleaning
-
-### [FoodLens AI / 食伴 AI](https://github.com/yuchan27/Ingredient-AI)
-A local-first diet analysis app built with Flutter, Firebase, Vercel and Gemini, covering food-image understanding, nutrition analysis, cloud synchronization and backend quota control.
-
-### [PyroDetector](https://github.com/yuchan27/Vision-Communication-Routing-based-on-Sensor-Fusion)
-Computer vision project exploring fire and smoke detection with YOLOv11.
-
-### [Cat Future Lab](https://github.com/yuchan27/Anime_Cat)
-An AI interaction experiment that converts natural-language intent into validated structured actions before updating application state.
-
----
-
-## Currently learning / exploring
-
-`Machine Learning` · `Deep Learning` · `Retrieval Evaluation` · `Reranking` · `Realtime AI` · `AI Infrastructure`
-
----
-
-## Portfolio & contact
-
-For the full visual portfolio, project stories and technical details:
-
-### [View my portfolio](https://yuchan27.github.io/?lang=en)
-
-[wuwu6249@gmail.com](mailto:wuwu6249@gmail.com) / [LinkedIn](https://www.linkedin.com/in/yu-cheng-chien-a42472384/)
-
----
-
-<sub>Taiwan / Backend × AI / Build useful systems, not just demos.</sub>
+| | |
+| --- | --- |
+| Core | TypeScript, Node.js, Python, PostgreSQL |
+| Search and models | pgvector, embeddings, BGE reranker, Gemini, YOLO |
+| Data and services | Back4App, Firebase, Twilio, Vercel |
+| Studying | Machine learning, deep learning, retrieval evaluation |
