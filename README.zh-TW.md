@@ -4,30 +4,30 @@
 
 # Yu-Cheng Chien
 
-可以叫我 yuchan。高雄科技大學資工系四年級，專注後端：檢索、即時語音與健康資料。
+嗨，我是 Yu-Cheng Chien，叫我 yuchan 就好。我在高雄科技大學念資工，今年大四。平常寫後端，做搜尋、語音通話，也整理健康資料。
 
-我在意系統怎麼運作：資料從哪裡來，服務如何串接，出錯時怎麼處理。
+我想搞懂系統是怎麼動的：資料從哪來、服務怎麼接、壞了怎麼辦。
 
 [網站](https://yuchan27.github.io/zh/?lang=zh) | [Email](mailto:wuwu6249@gmail.com) | [LinkedIn](https://www.linkedin.com/in/yu-cheng-chien-a42472384/)
 
 ## 作品
 
-- **[火災偵測與疏散導引](https://github.com/yuchan27/Vision-Communication-Routing-based-on-Sensor-Fusion)**：四支攝影機，YOLO 偵測火焰與煙霧，BFS 找出安全路線。研究原型。
-- **[廢土回收商](https://github.com/yuchan27/Game)**：以 Godot 開發的單機像素遊戲。開發中。
-- **[Cat Future Lab](https://github.com/yuchan27/Anime_Cat)**：用一句話操作網站。模型提出動作，程式檢查，由你決定。
-- **[食伴 AI](https://github.com/yuchan27/Ingredient-AI)**：Android App，拍下餐點或食品標示，產生可編輯的飲食紀錄。
+- **[火災偵測、逃生路線](https://github.com/yuchan27/Vision-Communication-Routing-based-on-Sensor-Fusion)**：用四支攝影機看學校地下室，YOLO 負責抓火和煙，再用 BFS 找一條能走的路。目前是研究用的原型。
+- **[廢土回收商](https://github.com/yuchan27/Game)**：用 Godot 做的單機像素遊戲，還在做。
+- **[Cat Future Lab](https://github.com/yuchan27/Anime_Cat)**：打一句話就能操作的網站。模型挑動作，程式檢查過，再問你要不要做。
+- **[食伴 AI](https://github.com/yuchan27/Ingredient-AI)**：Android App，拍一下餐點或食品標示，就會變成可以修改的飲食紀錄。
 
-未公開專案：
+沒公開的專案：
 
-- **混合檢索**：關鍵字與向量搜尋，加上重新排序，各租戶資料隔離。
-- **即時語音通話**：Twilio 通話音訊與即時語音模型雙向串流。
-- **健康資料整理**：整合台灣健康服務據點，去重並統一格式。
+- **混合搜尋**：關鍵字和向量一起搜，合併後重新排序，每個租戶的資料都分開。
+- **即時語音通話**：打電話就能跟 AI 講話，用 Twilio 接上即時語音模型。
+- **健康資料整理**：把散在各處的台灣健康服務據點合併、去掉重複、統一寫法。
 
 ## 技術
 
 | | |
 | --- | --- |
-| 主要技術 | TypeScript、Node.js、Python、PostgreSQL |
-| 檢索與模型 | pgvector、Embedding、BGE reranker、Gemini、YOLO |
-| 資料與服務 | Back4App、Firebase、Twilio、Vercel |
-| 正在學 | 機器學習、深度學習、檢索評估 |
+| 平常用 | TypeScript、Node.js、Python、PostgreSQL |
+| 搜尋和模型 | pgvector、Embedding、BGE reranker、Gemini、YOLO |
+| 資料和服務 | Back4App、Firebase、Twilio、Vercel |
+| 正在學 | 機器學習、深度學習、怎麼判斷搜尋結果好不好 |
